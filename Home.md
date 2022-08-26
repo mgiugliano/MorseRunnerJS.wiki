@@ -1,3 +1,3 @@
 Welcome to the MorseRunnerJS wiki!
 
-- ideas for [[look-and-feel]
+- ideas for (future) [look and feel](look-and-feel).
